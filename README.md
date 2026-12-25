@@ -30,3 +30,6 @@ This project was built with AI assistance as part of my Python learning journey.
 - Custom password length
 - Password strength checker
 - Graphical user interface
+
+## 📸 Project Output
+![Password Generator Output](output.png)
