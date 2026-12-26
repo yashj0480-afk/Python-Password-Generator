@@ -5,6 +5,12 @@ A beginner-friendly password generator built using Python.
 ## 📌 About the Project
 This project generates random passwords using Python.
 
+## ✨ Features
+- Secure random password generation
+- Custom password length
+- Optional special characters
+- Password strength checker (Weak, Medium, Strong)
+
 ## 🛠️ Technologies Used
 - Python
 - GitHub
@@ -27,8 +33,6 @@ This project generates random passwords using Python.
 This project was built with AI assistance as part of my Python learning journey.
 
 ## 🎯 Future Improvements
-- Custom password length
-- Password strength checker
 - Graphical user interface
 
 ## 📸 Project Output
