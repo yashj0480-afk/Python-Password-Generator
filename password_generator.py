@@ -3,6 +3,29 @@
 import secrets
 import string
 
+
+def check_strength(password):
+    score = 0
+
+    if len(password) >= 12:
+        score += 1
+    if any(c.isupper() for c in password):
+        score += 1
+    if any(c.islower() for c in password):
+        score += 1
+    if any(c.isdigit() for c in password):
+        score += 1
+    if any(not c.isalnum() for c in password):
+        score += 1
+
+    if score == 5:
+        return "Strong"
+    elif score >= 3:
+        return "Medium"
+    else:
+        return "Weak"
+
+
 SYMBOLS = "!@#$%^&*()-_=+?"
 
 
@@ -26,7 +49,9 @@ def main():
     try:
         length = int(input("Password length (default 16): ") or 16)
         use_symbols = input("Include symbols? (Y/n): ").strip().lower() != "n"
-        print("\nYour password:", generate_password(length, use_symbols))
+        password = generate_password(length, use_symbols)
+        print("\nYour password:", password)
+        print("Strength:", check_strength(password))
     except ValueError as error:
         print("Error:", error)
 
